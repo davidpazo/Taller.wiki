@@ -19,11 +19,13 @@ Esta aplicacion, es un programa para el control de los clientes y vehiculos de u
 * Login: Contiene los metodos necesarios para cargar la interfaz de identificacion para el usuario y que no entre nadie que no sepa la contraseña, el usuario por defecto es "taller" y la pass: "root"
 * Taller: Contiene todos los metodos de insercion, borrado, modificacion y consulta a la base de datos, contiene la tabla en la que se muestran todos los datos y castea las inserciones para que no haya errores de escritura.
 * Generarpdf: Simplemente contiene los imports de la libreria reportlab y el codigo correspondiente para generar el pdf automaticamente, se le llama directamente en el Taller.py
+* Setup.py: Clase generada para crear el ejecutable del programa, bien fuera en tar.gz para linux, el cual consegui hacer mediante Distutils, o exe para windows, pero cabe mencionar que he intentado generarlo con los 3 tipos de funciones que hay(distutils,setuptools, y py2exe) y con todos me decia que faltaban dlls.
 
 > Metodos y funciones(mas interesantes):
 * tooltip: He conseguido añadir tooltips a los botones que estan en la toolbar del Taller.glade, cuando pones el raton encima de cualquier boton te da una pequeña descripcion de lo que hace cada boton.
 * Popup: Es una ventana emergente con un label, al que le pasamos por parametro, un texto que segun el metodo cambia para ir guiando al usuario.
 * delete: Borra una fila de la base de datos, seleccionandola en la tabla
 * modificar: modifica una fila de la base de datos a traves de la matricula, ya que es la clave primaria.
+
 
 Proyecto realizado y distribuido por David Pazó López

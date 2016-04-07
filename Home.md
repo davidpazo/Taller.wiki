@@ -1,4 +1,4 @@
-# ¡Bienvenido/a a la wiki de A.V. Android 
+# ¡Bienvenido a la Wiki de Talleres Pazó
 
 ## Tabla de contenidos.
 
